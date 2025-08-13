@@ -1,0 +1,11 @@
+{
+  "description": "Meu portfólio",
+  "subdomain": "taufiquequiomo",
+  "owner": {
+    "repo": "https://github.com/Tfquimo/portifolio",
+    "email": "taltig8@gmail.com"
+  },
+  "record": {
+    "CNAME": "meu-portifolio-mu-five.vercel.app"
+  }
+}
